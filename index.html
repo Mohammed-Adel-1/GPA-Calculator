@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GPA Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>GPA Calculator 🎓</h1>
+
+    <div id="inputs">
+      <label for="subjects">How many subjects do you have?</label>
+      <input type="number" id="subjects" min="1" />
+      <button onclick="generateFields()">Continue</button>
+    </div>
+
+    <form id="gradesForm" style="display: none;">
+      <div id="subjectsContainer"></div>
+      <button type="submit">Calculate GPA</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <canvas id="bg-lines"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
