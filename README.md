@@ -10,7 +10,6 @@ A sleek and user-friendly GPA calculator website with a modern **black & gold** 
 - 🎖️ See your corresponding grade (A, B+, etc.).
 - 🖤💛 Stylish black & gold color scheme for a modern look.
 
-## 🚀 How to Use
 
 ## 🚀 How to Use
 
